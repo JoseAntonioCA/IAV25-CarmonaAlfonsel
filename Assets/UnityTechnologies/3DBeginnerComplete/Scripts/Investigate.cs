@@ -1,4 +1,5 @@
-﻿using System.Collections;
+﻿using FMODUnity;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.AI;
@@ -12,6 +13,7 @@ public class Investigate : BaseState
     Transform pointToInvestigate;
     public float investigationTime;
     float stopInvestigationCoolDown;
+    private StudioEventEmitter audioSource;
 
     private void OnEnable()
     {
@@ -72,6 +74,7 @@ public class Investigate : BaseState
         }
         stopInvestigationCoolDown = investigationTime;
         enemyComunicator = comunicator.GetComponent<EnemyComunicator>();
+        audioSource = GetComponent<StudioEventEmitter>();
         this.enabled = false;
     }
 
@@ -126,6 +129,8 @@ public class Investigate : BaseState
         if (navMeshAgent.remainingDistance < navMeshAgent.stoppingDistance * 3)
         {
 
+            audioSource.Stop();
+
             if (partnerToRevive != null)
             {
                 if (partnerToRevive.GetComponent<EnemyHealth>() != null && !partnerToRevive.GetComponent<EnemyHealth>().IsAlive())
@@ -144,6 +149,7 @@ public class Investigate : BaseState
 
             if (stopInvestigationCoolDown <= 0.0f)
             {
+                audioSource.Play();
                 GetComponent<WaypointPatrol>().enabled = true;
                 this.enabled = false;
             }

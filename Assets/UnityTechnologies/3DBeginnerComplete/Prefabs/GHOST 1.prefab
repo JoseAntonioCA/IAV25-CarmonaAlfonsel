@@ -224,6 +224,11 @@ PrefabInstance:
       objectReference: {fileID: 2647727048636838607}
     - target: {fileID: 1176990128951978394, guid: abeb186619cc7e6419cb81e1e4dfa162,
         type: 3}
+      propertyPath: visionRange
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1176990128951978394, guid: abeb186619cc7e6419cb81e1e4dfa162,
+        type: 3}
       propertyPath: navMeshAgent
       value: 
       objectReference: {fileID: 5714826435047488815}
@@ -239,6 +244,11 @@ PrefabInstance:
       objectReference: {fileID: 2647727048636838607}
     - target: {fileID: 2019560048712333803, guid: abeb186619cc7e6419cb81e1e4dfa162,
         type: 3}
+      propertyPath: visionRange
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2019560048712333803, guid: abeb186619cc7e6419cb81e1e4dfa162,
+        type: 3}
       propertyPath: navMeshAgent
       value: 
       objectReference: {fileID: 5714826435047488815}
@@ -252,6 +262,11 @@ PrefabInstance:
       propertyPath: comunicator
       value: 
       objectReference: {fileID: 2647727048636838607}
+    - target: {fileID: 2295513564009944732, guid: abeb186619cc7e6419cb81e1e4dfa162,
+        type: 3}
+      propertyPath: visionRange
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 2295513564009944732, guid: abeb186619cc7e6419cb81e1e4dfa162,
         type: 3}
       propertyPath: navMeshAgent
