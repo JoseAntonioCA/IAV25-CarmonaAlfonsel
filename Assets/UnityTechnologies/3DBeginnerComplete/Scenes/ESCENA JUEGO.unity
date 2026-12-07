@@ -2486,6 +2486,11 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8813927934501296299, guid: 78505dcdeb8a03f44a9badac28c88bf8,
+        type: 3}
+      propertyPath: OverrideAttenuation
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8970075896589992346, guid: 78505dcdeb8a03f44a9badac28c88bf8,
         type: 3}
       propertyPath: EventPlayTrigger
@@ -3258,7 +3263,8 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Player
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: -6661345214335908884, guid: e58a8494f35e17f45ba5bbffdfb92517, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -5171,6 +5177,7 @@ GameObject:
   - component: {fileID: 1903735819}
   - component: {fileID: 1903735818}
   - component: {fileID: 1903735817}
+  - component: {fileID: 1903735821}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -5322,6 +5329,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 53.25, y: 0, z: 0}
+--- !u!114 &1903735821
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1903735816}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  nonRigidbodyVelocity: 0
+  attenuationObject: {fileID: 1462502263}
 --- !u!225 &1916282332 stripped
 CanvasGroup:
   m_CorrespondingSourceObject: {fileID: 3195947575264462198, guid: 25a9b51216ac79a4d8058aa58c2d6889,

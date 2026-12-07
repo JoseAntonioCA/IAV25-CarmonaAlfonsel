@@ -41,7 +41,7 @@ MonoBehaviour:
   Path: FMOD/output build/Desktop/Musica.bank
   Name: Musica
   StudioPath: bank:/Musica
-  lastModified: 639312287979762994
+  lastModified: 639322649638604833
   FileSizes: []
   Exists: 1
 --- !u!114 &-4258805870828383892
@@ -200,7 +200,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -1162272293920383781}
   cacheVersion: 131861
-  cacheTime: 639313023411481081
+  cacheTime: 639322649638604833
   SerializableEventsDict:
   - key: event:/Musica Ambiente
     index: 0
@@ -230,7 +230,7 @@ MonoBehaviour:
   - {fileID: -7799968576922002620}
   IsStream: 1
   Is3D: 0
-  IsOneShot: 1
+  IsOneShot: 0
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
