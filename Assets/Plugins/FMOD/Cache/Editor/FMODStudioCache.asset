@@ -41,7 +41,7 @@ MonoBehaviour:
   Path: FMOD/output build/Desktop/Musica.bank
   Name: Musica
   StudioPath: bank:/Musica
-  lastModified: 639312287979762994
+  lastModified: 639322590942876277
   FileSizes: []
   Exists: 1
 --- !u!114 &-4258805870828383892
@@ -103,9 +103,36 @@ MonoBehaviour:
   Path: FMOD/output build/Desktop/Common SFX.bank
   Name: Common SFX
   StudioPath: bank:/Common SFX
-  lastModified: 639313023411192519
+  lastModified: 639322622528032633
   FileSizes: []
   Exists: 1
+--- !u!114 &-1467239079067580966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Musica Persecucion
+  m_EditorClassIdentifier: 
+  Path: event:/Musica Persecucion
+  Guid:
+    Data1: -1409383505
+    Data2: 1285823437
+    Data3: -438712434
+    Data4: 1735731101
+  Banks:
+  - {fileID: -7799968576922002620}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 124827
 --- !u!114 &-1162272293920383781
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -121,10 +148,10 @@ MonoBehaviour:
   Path: FMOD/output build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639313023411481081
+  lastModified: 639322647353423059
   FileSizes:
   - Name: 
-    Value: 1210
+    Value: 1256
   Exists: 1
 --- !u!114 &-1125282324392891471
 MonoBehaviour:
@@ -194,13 +221,14 @@ MonoBehaviour:
   - {fileID: 1010374880223902878}
   - {fileID: 2311576539327076011}
   - {fileID: 2364206052820782155}
+  - {fileID: -1467239079067580966}
   EditorParameters: []
   MasterBanks:
   - {fileID: 4996830392788695232}
   StringsBanks:
   - {fileID: -1162272293920383781}
   cacheVersion: 131861
-  cacheTime: 639313023411481081
+  cacheTime: 639322647353423059
   SerializableEventsDict:
   - key: event:/Musica Ambiente
     index: 0
@@ -208,6 +236,8 @@ MonoBehaviour:
     index: 1
   - key: snapshot:/Escondido
     index: 2
+  - key: event:/Musica Persecucion
+    index: 3
 --- !u!114 &1010374880223902878
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -230,35 +260,11 @@ MonoBehaviour:
   - {fileID: -7799968576922002620}
   IsStream: 1
   Is3D: 0
-  IsOneShot: 1
+  IsOneShot: 0
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 191712
---- !u!114 &1892598198011857061
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
-  m_Name: parameter:/Escondido/HiddenState_ReverbAmount
-  m_EditorClassIdentifier: 
-  Name: HiddenState_ReverbAmount
-  StudioPath: 
-  Min: 0
-  Max: 1
-  Default: 0
-  ID:
-    data1: 2926229633
-    data2: 2383965739
-  Type: 0
-  IsGlobal: 0
-  Labels: []
-  Exists: 1
+  Length: 177384
 --- !u!114 &2311576539327076011
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -311,8 +317,7 @@ MonoBehaviour:
   IsStream: 0
   Is3D: 0
   IsOneShot: 0
-  Parameters:
-  - {fileID: 1892598198011857061}
+  Parameters: []
   MinDistance: 0
   MaxDistance: 0
   Length: 0
@@ -331,7 +336,7 @@ MonoBehaviour:
   Path: FMOD/output build/Desktop/Enemigos.bank
   Name: Enemigos
   StudioPath: bank:/Enemigos
-  lastModified: 639313023411279607
+  lastModified: 639321642925758651
   FileSizes: []
   Exists: 1
 --- !u!114 &3364132442973467589
@@ -349,7 +354,7 @@ MonoBehaviour:
   Path: FMOD/output build/Desktop/Jugador.bank
   Name: Jugador
   StudioPath: bank:/Jugador
-  lastModified: 639312132716474944
+  lastModified: 639321642925813836
   FileSizes: []
   Exists: 1
 --- !u!114 &4996830392788695232
@@ -367,7 +372,7 @@ MonoBehaviour:
   Path: FMOD/output build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639313023411465971
+  lastModified: 639322647353402985
   FileSizes: []
   Exists: 1
 --- !u!114 &6235865349132445775
