@@ -18,7 +18,16 @@ public class WaypointPatrol : BaseState
         audioSource.SetParameter("Velocidad", 0f);
     }
 
-    void Awake ()
+    private void Awake()
+    {
+        audioSource = GetComponent<StudioEventEmitter>();
+
+        GameObject playerObject = GameObject.FindWithTag("Player");
+        if (playerObject != null)
+            player = playerObject.transform;
+    }
+
+    void Start ()
     {
         GameObject gameManagerObject = GameObject.FindWithTag("GameManager");
         if (gameManagerObject != null)

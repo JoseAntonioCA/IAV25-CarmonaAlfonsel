@@ -42,8 +42,16 @@ public class ChasePlayer : BaseState
         partnerAlert = false;
         audioSource.SetParameter("Velocidad", 0f);
     }
+    private void Awake()
+    {
+        audioSource = GetComponent<StudioEventEmitter>();
 
-    void Awake()
+        GameObject playerObject = GameObject.FindWithTag("Player");
+        if (playerObject != null)
+            player = playerObject.transform;
+    }
+
+    void Start()
     {
         GameObject gameManagerObject = GameObject.FindWithTag("GameManager");
         if (gameManagerObject != null)
