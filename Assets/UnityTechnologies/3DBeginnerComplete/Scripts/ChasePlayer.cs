@@ -43,7 +43,7 @@ public class ChasePlayer : BaseState
         audioSource.SetParameter("Velocidad", 0f);
     }
 
-    void Start()
+    void Awake()
     {
         GameObject gameManagerObject = GameObject.FindWithTag("GameManager");
         if (gameManagerObject != null)
