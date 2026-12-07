@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{fae9e881-2c88-4f0d-a10f-0993ccba4040}">
+	<object class="AudioFile" id="{dda861b6-245b-494b-8ede-8e80469f80fb}">
 		<property name="assetPath">
-			<value>06. Encounter.mp3</value>
+			<value>06. Encounter.wav</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>
@@ -14,7 +14,7 @@
 			<value>2</value>
 		</property>
 		<property name="length">
-			<value>141.1395918367347</value>
+			<value>124.8272335600907</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{7c952712-a087-4d39-8e42-018ffcf8a421}</destination>

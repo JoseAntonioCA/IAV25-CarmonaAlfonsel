@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{83bc3f81-d1d8-4906-b66f-c8456d11dba5}">
+		<property name="name">
+			<value>Reverb Group</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{ff164de5-480e-4cad-acba-128661657624}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{daf94253-3d8e-413d-b14d-5670d29ed79f}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{f83d9711-93a9-4dbc-8dd9-162d499877f9}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{ff164de5-480e-4cad-acba-128661657624}">
+		<relationship name="effects">
+			<destination>{ca90ab23-83d0-4731-b50b-dfc84ef10a3f}</destination>
+			<destination>{b7549a99-73b0-4621-8d9a-17fed69ddc8a}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{daf94253-3d8e-413d-b14d-5670d29ed79f}" />
+	<object class="MixerSend" id="{ca90ab23-83d0-4731-b50b-dfc84ef10a3f}">
+		<property name="inputFormat">
+			<value>2</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{984fa87e-b7b7-40a8-a77a-c3646c144aee}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusFader" id="{b7549a99-73b0-4621-8d9a-17fed69ddc8a}" />
+</objects>
