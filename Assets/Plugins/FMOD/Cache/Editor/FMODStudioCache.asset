@@ -41,7 +41,7 @@ MonoBehaviour:
   Path: FMOD/output build/Desktop/Musica.bank
   Name: Musica
   StudioPath: bank:/Musica
-  lastModified: 639322655894247231
+  lastModified: 639322590942876277
   FileSizes: []
   Exists: 1
 --- !u!114 &-4258805870828383892
@@ -103,7 +103,7 @@ MonoBehaviour:
   Path: FMOD/output build/Desktop/Common SFX.bank
   Name: Common SFX
   StudioPath: bank:/Common SFX
-  lastModified: 639322655893900764
+  lastModified: 639322678264558909
   FileSizes: []
   Exists: 1
 --- !u!114 &-1467239079067580966
@@ -148,7 +148,7 @@ MonoBehaviour:
   Path: FMOD/output build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639322655893920943
+  lastModified: 639322647353423059
   FileSizes:
   - Name: 
     Value: 1256
@@ -228,7 +228,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -1162272293920383781}
   cacheVersion: 131861
-  cacheTime: 639322655894247231
+  cacheTime: 639322678264558909
   SerializableEventsDict:
   - key: event:/Musica Ambiente
     index: 0
@@ -336,7 +336,7 @@ MonoBehaviour:
   Path: FMOD/output build/Desktop/Enemigos.bank
   Name: Enemigos
   StudioPath: bank:/Enemigos
-  lastModified: 639313023411279607
+  lastModified: 639321642925758651
   FileSizes: []
   Exists: 1
 --- !u!114 &3364132442973467589
@@ -354,7 +354,7 @@ MonoBehaviour:
   Path: FMOD/output build/Desktop/Jugador.bank
   Name: Jugador
   StudioPath: bank:/Jugador
-  lastModified: 639312132716474944
+  lastModified: 639321642925813836
   FileSizes: []
   Exists: 1
 --- !u!114 &4996830392788695232
@@ -372,7 +372,7 @@ MonoBehaviour:
   Path: FMOD/output build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639322655893910774
+  lastModified: 639322647353402985
   FileSizes: []
   Exists: 1
 --- !u!114 &6235865349132445775

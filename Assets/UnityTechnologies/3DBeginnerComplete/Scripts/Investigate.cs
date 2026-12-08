@@ -17,6 +17,7 @@ public class Investigate : BaseState
 
     private void OnEnable()
     {
+        audioSource.Play();
         Debug.Log("VOY A INVESTIGAR");
     }
     private void OnDisable()
@@ -46,6 +47,14 @@ public class Investigate : BaseState
     {
         partnerToRevive = obj;
     }
+    private void Awake()
+    {
+        audioSource = GetComponent<StudioEventEmitter>();
+
+        GameObject playerObject = GameObject.FindWithTag("Player");
+        if (playerObject != null)
+            player = playerObject.transform;
+    }
 
     void Start()
     {
@@ -62,19 +71,8 @@ public class Investigate : BaseState
         {
             Debug.LogWarning("No se encontró un objeto con la etiqueta 'GameManager'.");
         }
-
-        GameObject playerObject = GameObject.FindWithTag("Player");
-        if (playerObject != null)
-        {
-            player = playerObject.transform;
-        }
-        else
-        {
-            Debug.LogWarning("No se encontró un objeto con la etiqueta 'Player'.");
-        }
         stopInvestigationCoolDown = investigationTime;
         enemyComunicator = comunicator.GetComponent<EnemyComunicator>();
-        audioSource = GetComponent<StudioEventEmitter>();
         this.enabled = false;
     }
 
@@ -110,6 +108,7 @@ public class Investigate : BaseState
                     GetComponent<Investigate>().GoToPointToInvestigate(hit.transform);
 
                     GetComponent<Investigate>().PartnerToRevive(hit.collider.gameObject);
+                    audioSource.Play();
                 }
                 else if (hit.collider.gameObject.CompareTag("PLAYER_ITEM"))
                 {
@@ -117,6 +116,7 @@ public class Investigate : BaseState
                     GetComponent<Investigate>().enabled = true;
                     GetComponent<Investigate>().ObjectToDestroy(hit.collider.gameObject);
                     GetComponent<Investigate>().GoToPointToInvestigate(hit.transform);
+                    audioSource.Play();
                 }
             }
         }
@@ -125,7 +125,8 @@ public class Investigate : BaseState
     void Update()
     {
         DetectSmth();
-
+        if (!enabled)
+            return;
         if (navMeshAgent.remainingDistance < navMeshAgent.stoppingDistance * 3)
         {
 
@@ -149,7 +150,6 @@ public class Investigate : BaseState
 
             if (stopInvestigationCoolDown <= 0.0f)
             {
-                audioSource.Play();
                 GetComponent<WaypointPatrol>().enabled = true;
                 this.enabled = false;
             }

@@ -29,6 +29,7 @@ public class ChasePlayer : BaseState
         originalStoppingDistance = navMeshAgent.stoppingDistance;
         playerVisible = true;
         partnerAlert = true;
+        audioSource.Play();
         audioSource.SetParameter("Velocidad", 1f);
         navMeshAgent.SetDestination(player.position);
         
@@ -66,22 +67,10 @@ public class ChasePlayer : BaseState
         {
             Debug.LogWarning("No se encontró un objeto con la etiqueta 'GameManager'.");
         }
-
-        GameObject playerObject = GameObject.FindWithTag("Player");
-        if (playerObject != null)
-        {
-            player = playerObject.transform;
-        }
-        else
-        {
-            Debug.LogWarning("No se encontró un objeto con la etiqueta 'Player'.");
-        }
         playerVisible = false;
         partnerAlert = false;
         enemyComunicator = comunicator.GetComponent<EnemyComunicator>();
         stopChaseCoolDown = chaseTime;
-
-        audioSource = GetComponent<StudioEventEmitter>();
         this.enabled = false;
     }
 
@@ -122,6 +111,7 @@ public class ChasePlayer : BaseState
 
     void Update()
     {
+        audioSource.SetParameter("Velocidad", 1f);
         DetectSmth();
 
         transform.rotation = navMeshAgent.transform.rotation;
@@ -147,12 +137,16 @@ public class ChasePlayer : BaseState
                 Debug.Log("MIRO AQUÍ MISMO SI ENCUENTRO AL JUGADOR");
                 GetComponent<Investigate>().enabled = true;
                 GetComponent<Investigate>().GoToPointToInvestigate(transform);
+                audioSource.Play();
+                audioSource.SetParameter("Velocidad", 0f);
             }
             else
             {
                 Debug.Log("PERDÍ AL JUGADOR, VOY A UN PUNTO CERCANO");
                 GetComponent<Investigate>().enabled = true;
                 GetComponent<Investigate>().GoToPointToInvestigate(RandomDestination());
+                audioSource.Play();
+                audioSource.SetParameter("Velocidad", 0f);
             }
             gameManager.PlayerIsMissing();
             this.enabled = false;
@@ -171,6 +165,8 @@ public class ChasePlayer : BaseState
                 enemyComunicator.StopChasingPlayer();
                 GetComponent<WaypointPatrol>().enabled = true;
                 this.enabled = false;
+                audioSource.Play();
+                audioSource.SetParameter("Velocidad", 0f);
             }
         }
 

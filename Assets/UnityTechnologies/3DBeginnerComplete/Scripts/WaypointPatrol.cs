@@ -15,6 +15,12 @@ public class WaypointPatrol : BaseState
     private void OnEnable()
     {
         navMeshAgent.SetDestination(waypoints[m_CurrentWaypointIndex].position);
+
+        if (!audioSource.IsPlaying())
+        {
+            audioSource.Play();
+        }
+
         audioSource.SetParameter("Velocidad", 0f);
     }
 
@@ -42,19 +48,8 @@ public class WaypointPatrol : BaseState
         {
             Debug.LogWarning("No se encontró un objeto con la etiqueta 'GameManager'.");
         }
-
-        GameObject playerObject = GameObject.FindWithTag("Player");
-        if (playerObject != null)
-        {
-            player = playerObject.transform;
-        }
-        else
-        {
-            Debug.LogWarning("No se encontró un objeto con la etiqueta 'Player'.");
-        }
         navMeshAgent.SetDestination (waypoints[0].position);
         enemyComunicator = comunicator.GetComponent<EnemyComunicator>();
-        audioSource = GetComponent<StudioEventEmitter>();
     }
 
     public override void DetectSmth()
@@ -104,6 +99,8 @@ public class WaypointPatrol : BaseState
     void Update ()
     {
         DetectSmth();
+        if (!enabled)
+            return;
         transform.rotation = navMeshAgent.transform.rotation;
         if (navMeshAgent.remainingDistance < navMeshAgent.stoppingDistance)
         {
